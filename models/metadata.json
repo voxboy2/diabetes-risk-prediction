@@ -1,0 +1,61 @@
+{
+  "source": "NHANES 2017-March 2020 Pre-pandemic",
+  "n_rows_model_dataset": 3110,
+  "n_features_raw": 6,
+  "raw_features": [
+    "RIDAGEYR",
+    "BMXWAIST",
+    "MCQ300C",
+    "LBDHDD",
+    "avg_sbp",
+    "RIDRETH3"
+  ],
+  "numeric_features": [
+    "RIDAGEYR",
+    "BMXWAIST",
+    "LBDHDD",
+    "avg_sbp"
+  ],
+  "categorical_features": [
+    "MCQ300C"
+  ],
+  "processed_feature_count": 6,
+  "target_definition": "Diabetes = doctor diagnosis OR fasting glucose >=126 mg/dL OR HbA1c >=6.5%. Non-diabetes = no diagnosis AND glucose <100 AND HbA1c <5.7. Ambiguous/prediabetes removed.",
+  "include_lab_target_features": false,
+  "notebook_alignment": "Top-6 prototype version based on the strongest SHAP predictors. The full dissertation model uses the wider feature set.",
+  "prototype_type": "Top 6 feature prototype",
+  "top_6_features": [
+    "RIDAGEYR",
+    "BMXWAIST",
+    "MCQ300C",
+    "LBDHDD",
+    "avg_sbp",
+    "RIDRETH3"
+  ],
+  "metrics": [
+    {
+      "model": "random_forest",
+      "accuracy": 0.8247588424437299,
+      "precision": 0.8422459893048129,
+      "recall": 0.863013698630137,
+      "f1": 0.8525033829499323,
+      "auc": 0.8963114972549439
+    },
+    {
+      "model": "xgboost",
+      "accuracy": 0.8311897106109325,
+      "precision": 0.8591160220994475,
+      "recall": 0.852054794520548,
+      "f1": 0.8555708390646493,
+      "auc": 0.9051223282341025
+    },
+    {
+      "model": "logistic_regression",
+      "accuracy": 0.8263665594855305,
+      "precision": 0.8599439775910365,
+      "recall": 0.8410958904109589,
+      "f1": 0.850415512465374,
+      "auc": 0.9002825009327862
+    }
+  ]
+}
