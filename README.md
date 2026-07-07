@@ -1,7 +1,6 @@
 
 # NHANES Diabetes Risk Screening System
 
-This is the clean NHANES version of your diabetes risk screening system.
 
 ## What this contains
 
@@ -25,7 +24,7 @@ This is the clean NHANES version of your diabetes risk screening system.
 
 ## Important
 
-This system is for academic/demo decision support only. It is not a medical diagnosis tool.
+This system is for academic/demo decision support only and not a medical diagnosis tool.
 
 The target is created as:
 
